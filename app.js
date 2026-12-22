@@ -35,6 +35,7 @@ function alterar_Status_Botao(){
             botao.classList.add('container__botao-desabilitado');
         }
     }
+    
 
     function reiniciar(){
         document.getElementById('quantidade').value = '';
